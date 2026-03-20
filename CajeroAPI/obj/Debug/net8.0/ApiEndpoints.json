@@ -1,0 +1,242 @@
+[
+  {
+    "ContainingType": "CajeroAPI.Controllers.BitacoraController",
+    "Method": "ObtenerBitacora",
+    "RelativePath": "api/Bitacora/Bitacora",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Bitacora",
+        "Type": "CajeroAPI.DTO.BitacoraDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaBancariaController",
+    "Method": "Crear",
+    "RelativePath": "api/CuentaBancaria",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.CuentaBancariaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaBancariaController",
+    "Method": "Actualizar",
+    "RelativePath": "api/CuentaBancaria",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.CuentaBancariaUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaBancariaController",
+    "Method": "Obtener",
+    "RelativePath": "api/CuentaBancaria/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaHabienteController",
+    "Method": "Crear",
+    "RelativePath": "api/CuentaHabiente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.CuentaHabienteCreateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaHabienteController",
+    "Method": "Actualizar",
+    "RelativePath": "api/CuentaHabiente",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.CuentaHabienteUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.CuentaHabienteController",
+    "Method": "Obtener",
+    "RelativePath": "api/CuentaHabiente/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TarjetaDebitoController",
+    "Method": "Crear",
+    "RelativePath": "api/TarjetaDebito",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.TarjetaDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TarjetaDebitoController",
+    "Method": "Actualizar",
+    "RelativePath": "api/TarjetaDebito",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.TarjetaUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TarjetaDebitoController",
+    "Method": "Obtener",
+    "RelativePath": "api/TarjetaDebito/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TransaccionController",
+    "Method": "Cheque",
+    "RelativePath": "api/Transaccion/Cheque",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.ChequeDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TransaccionController",
+    "Method": "Deposito",
+    "RelativePath": "api/Transaccion/Deposito",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.DepositoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TransaccionController",
+    "Method": "NotaCredito",
+    "RelativePath": "api/Transaccion/NotaCredito",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.NotaCreditoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TransaccionController",
+    "Method": "NotaDebito",
+    "RelativePath": "api/Transaccion/NotaDebito",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.NotaDebitoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CajeroAPI.Controllers.TransaccionController",
+    "Method": "Retiro",
+    "RelativePath": "api/Transaccion/Retiro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CajeroAPI.DTO.RetiroDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

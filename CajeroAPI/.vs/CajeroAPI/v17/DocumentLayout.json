@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\repository\\bitacorarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:repository\\bitacorarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\repository\\tarjetarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:repository\\tarjetarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\controllers\\bitacoracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:controllers\\bitacoracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\dto\\bitacorarespuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:dto\\bitacorarespuestadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\dto\\bitacoradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:dto\\bitacoradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\repository\\cuentahabienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:repository\\cuentahabienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\repository\\cuentabancariarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:repository\\cuentabancariarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\repository\\transaccionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:repository\\transaccionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|c:\\users\\josseline galeano\\onedrive\\escritorio\\cajeroapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C406A3D7-7422-4660-97E4-A10170003EB2}|CajeroAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1059,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BitacoraRespuestaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\DTO\\BitacoraRespuestaDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\BitacoraRespuestaDTO.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\DTO\\BitacoraRespuestaDTO.cs",
+              "RelativeToolTip": "DTO\\BitacoraRespuestaDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:59:56.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BitacoraDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\DTO\\BitacoraDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\BitacoraDTO.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\DTO\\BitacoraDTO.cs",
+              "RelativeToolTip": "DTO\\BitacoraDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:42:30.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BitacoraRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\BitacoraRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\BitacoraRepository.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\BitacoraRepository.cs",
+              "RelativeToolTip": "Repository\\BitacoraRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:39:18.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BitacoraController.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Controllers\\BitacoraController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BitacoraController.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Controllers\\BitacoraController.cs",
+              "RelativeToolTip": "Controllers\\BitacoraController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T07:16:41.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TarjetaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\TarjetaRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\TarjetaRepository.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\TarjetaRepository.cs",
+              "RelativeToolTip": "Repository\\TarjetaRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:37:40.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CuentaBancariaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\CuentaBancariaRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CuentaBancariaRepository.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\CuentaBancariaRepository.cs",
+              "RelativeToolTip": "Repository\\CuentaBancariaRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:38:47.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransaccionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\TransaccionRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\TransaccionRepository.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\TransaccionRepository.cs",
+              "RelativeToolTip": "Repository\\TransaccionRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:36:30.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CuentaHabienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\CuentaHabienteRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CuentaHabienteRepository.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Repository\\CuentaHabienteRepository.cs",
+              "RelativeToolTip": "Repository\\CuentaHabienteRepository.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAiwAwAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T06:33:14.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T04:42:47.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Josseline Galeano\\OneDrive\\Escritorio\\CajeroAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-19T06:42:46.473Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
